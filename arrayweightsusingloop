@@ -1,0 +1,11 @@
+import java.util.*;
+public class arrayweightsusingloop{
+	public static void main(String args[]){
+		int weight[]={1,2,3,4};
+		for(int i=0;i<weight.length;i++){
+			System.out.println(weight[i]);
+		}
+	}
+}
+
+		
