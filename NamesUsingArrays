@@ -1,0 +1,14 @@
+import java.util.*;
+public class NamesUsingArrays{
+	public static void main(String args[]){
+		String names[]=new String[4];
+		names[0]="rupa";
+		names[1]="sai";
+		names[2]="kala";
+		names[3]="naga";
+		System.out.println("name 1 : "+names[0]);
+		System.out.println("name 2 : "+names[1]);
+		System.out.println("name 3 : "+names[2]);
+		System.out.println("name 4 : "+names[3]);
+	}
+}
