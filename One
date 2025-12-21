@@ -1,0 +1,14 @@
+import java.util.*;
+public class One{
+	public static void main(String args[]){
+		Scanner sc=new Scanner(System.in);
+		String a =sc.next();
+		int b=sc.nextInt();
+		float c=sc.nextFloat();
+		double d=sc.nextDouble();
+		System.out.println(a+" is a value");
+		System.out.println(b+" is b value");
+		System.out.println(c+" is c value");
+		System.out.println(d+" is d value");
+	}
+}
