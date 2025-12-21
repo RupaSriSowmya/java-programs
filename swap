@@ -1,0 +1,11 @@
+Problem: Write a code so that it swaps strings between these two variables. That means a  will have value "Udemy" and b  will have string "Java".
+public class Exercise {
+    public String a = "Java";
+    public String b = "Udemy";
+    
+    public void swapStrings() {
+       String t=a;
+        a=b;
+        b=t;
+    }
+}
