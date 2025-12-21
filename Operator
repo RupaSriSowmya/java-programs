@@ -1,0 +1,143 @@
+import java.util.*;
+public class Operator{
+	public static void main(String args[]){
+		arithmetic operator:
+		increment,decrement:
+		int x=10;
+		int y=11;
+		
+		y=++x;
+		System.out.println("increment of x is: "+x);
+		System.out.println("increment of x is: "+y);
+		output:
+		increment of x is: 11
+        increment of x is: 11
+		
+		y=x++;
+		System.out.println("increment of x is: "+x);
+		System.out.println("increment of y is: "+y);
+		output:
+		increment of x is: 11
+		increment of y is: 10
+		
+		y++;
+		System.out.println("increment of y is: "+y);
+		output:
+		increment of y is: 12
+		
+		++y;
+		System.out.println("increment of y is: "+y);
+		output:
+		increment of y is: 12
+		
+		x=x+1;
+		x++;
+		System.out.println("increment of x is: "+x);
+		++x;
+		System.out.println("increment of x is: "+x);
+		output:
+		increment of x is: 12
+		increment of x is: 13
+		addition , subraction , multiplication , division :
+		int x=10;
+		int y=8;
+		int z=6;
+		int result=(((x+y)-(x-z))*12)/z;
+		System.out.print("result : "+result);
+		output:
+		result : 28
+		
+		modulus:
+		int x=10;
+		int y=8;
+		int result=x%y;
+		System.out.print("result : "+result);
+		output:
+		result : 2
+		int x=5;
+		System.out.println("result is: "+x);
+		x+=10;
+		System.out.println("result is: "+x);		
+		x-=5;
+		System.out.println("result is: "+x);		
+		x*=2;
+		System.out.println("result is: "+x);
+		x/=3;
+		System.out.println("result is: "+x);
+		x%=4;
+		System.out.println("result is: "+x);
+		
+		output:
+		result is: 5
+		result is: 15
+		result is: 10
+		result is: 20
+		result is: 6
+		result is: 2
+		*/
+
+relational operator:
+		int x=10;
+		int y=5;
+		boolean compare;
+		/*compare=(x==y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: false
+		
+		compare=(x!=y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: true
+		
+		compare=(x>=y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: true
+		
+		compare=(x<=y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: false
+		
+		compare=(x>y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: true
+		
+		compare=(x<y);
+		System.out.println("result is: "+compare);
+		output:
+		result is: false
+
+boolean logic operator:		
+		boolean n=true;
+		System.out.println("result is: "+n);
+		System.out.println("result is: "+!n);
+		output:
+		result is: true
+		result is: false
+		*/
+		boolean c;
+		boolean n=true;
+		boolean m=false;
+		/*c=(n&&m);
+		System.out.println("result is: "+c);
+		output:
+		result is: false
+		
+		c=(n||m);
+		System.out.println("result is: "+c);
+		output:
+		result is: true
+
+		ternary operator:
+		int age=20;
+		boolean canvote;
+		canvote =(age>=18)?true:false;
+		System.out.println("result is: "+canvote);
+		output:
+		result is: true
+
+	}
+}
