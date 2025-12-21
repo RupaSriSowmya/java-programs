@@ -1,0 +1,11 @@
+public class Addition{
+	public static void main(String[] args)
+	{
+		int num1=10;
+		int num2=100;
+		int result=num1+num2;
+		System.out.print("the result is: "+result);
+	}
+}
+output:
+the result is: 110
