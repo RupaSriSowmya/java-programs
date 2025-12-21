@@ -12,3 +12,9 @@ public class NamesUsingArrays{
 		System.out.println("name 4 : "+names[3]);
 	}
 }
+output:
+name 1 : rupa
+name 2 : sai
+name 3 : kala
+name 4 : naga
+
