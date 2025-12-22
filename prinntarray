@@ -1,0 +1,21 @@
+Given an array arr[], print all its elements space-separated.
+
+Note: You don't need to move to the next line after printing all elements of the array (space-separated)
+// User function Template for Java
+import java.util.*;
+class Solution {
+    Scanner sc=new Scanner(System.in);
+    void printArray(int arr[]) {
+        for(int i=0;i<arr.length;i++){
+         System.out.print(arr[i]+" ");
+        }
+    }
+}
+output:
+Compilation Completed
+Input: 
+9 8 7 5
+Your Output:
+9 8 7 5
+Expected Output:
+9 8 7 5
